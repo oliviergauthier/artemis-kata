@@ -1,3 +1,6 @@
-from .a import main
+from python_sample.app import app
 
-__all__ = ["main"]
+def main() -> None:
+    app()
+
+__all__ = ["app", "main"]
