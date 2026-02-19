@@ -1,11 +1,8 @@
 [project]
-name = "python-sample"
+name = "artemis"
 version = "0.1.0"
-description = "Add your description here"
+description = "Sample project in python serving as coding dojo"
 readme = "README.md"
-authors = [
-    { name = "Olivier Gauthier", email = "ogauthier@betomorrow.com" }
-]
 requires-python = ">=3.13"
 dependencies = [
     "typer>=0.24.0",
@@ -13,7 +10,7 @@ dependencies = [
 ]
 
 [project.scripts]
-python-sample = "python_sample.cli:app"
+artemis = "artemis.cli:app"
 
 [project.optional-dependencies]
 dev = [

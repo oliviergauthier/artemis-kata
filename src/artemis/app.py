@@ -2,9 +2,9 @@ from pathlib import Path
 
 from wireup import injectable
 
-from python_sample.app_input_parser import AppInputParser
-from python_sample.app_input_reader import AppInputReader
-from python_sample.app_output_formatter import AppOutputFormatter
+from artemis.app_input_parser import AppInputParser
+from artemis.app_input_reader import AppInputReader
+from artemis.app_output_formatter import AppOutputFormatter
 
 @injectable
 class App:

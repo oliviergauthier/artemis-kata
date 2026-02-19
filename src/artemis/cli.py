@@ -4,8 +4,8 @@ from pathlib import Path
 import typer
 import wireup
 
-import python_sample
-from python_sample.app import App
+import artemis
+from artemis.app import App
 
 app = typer.Typer()
 
@@ -17,7 +17,7 @@ def run(filename: Path = typer.Argument(..., help="The file to read from")):
     )
 
     container = wireup.create_sync_container(
-        injectables=[python_sample]
+        injectables=[artemis]
     )
     application = container.get(App)
     result = application.run(filename)

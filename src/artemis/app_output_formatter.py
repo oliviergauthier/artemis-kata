@@ -1,7 +1,6 @@
 from wireup import injectable
 
-from python_sample.domain.direction import Direction
-from python_sample.domain.rover import Rover
+from artemis.domain.rover import Rover
 
 
 @injectable

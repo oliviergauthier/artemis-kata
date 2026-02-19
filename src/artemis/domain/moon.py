@@ -1,4 +1,4 @@
-from python_sample.domain.coordinate import Coordinate
+from artemis.domain.coordinate import Coordinate
 
 
 class Moon:
