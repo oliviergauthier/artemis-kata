@@ -1,7 +1,7 @@
 import re
 
 from python_sample.domain.command import Command
-from python_sample.domain.coordinates import Coordinates
+from python_sample.domain.coordinate import Coordinate
 from python_sample.domain.direction import Direction
 from python_sample.domain.moon import Moon
 from python_sample.domain.rover import Rover
@@ -22,7 +22,7 @@ class AppInputParser:
         x = int(parts[0])
         y = int(parts[1])
         direction = Direction(parts[2])
-        return Rover(Coordinates(x, y), direction, moon)
+        return Rover(Coordinate(x, y), direction, moon)
 
     def parse_commands(self, line: str) -> list[Command]:
         print(f"Parsing commands: {line}")

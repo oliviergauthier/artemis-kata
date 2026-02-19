@@ -1,4 +1,4 @@
-from python_sample.domain.coordinates import Coordinates
+from python_sample.domain.coordinate import Coordinate
 
 
 class Moon:
@@ -9,5 +9,5 @@ class Moon:
         self.width = width
         self.height = height
 
-    def contains(self, coordinate: Coordinates):
+    def contains(self, coordinate: Coordinate):
         return 0 <= coordinate.x <= self.width and 0 <= coordinate.y <= self.height
