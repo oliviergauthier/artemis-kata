@@ -1,22 +1,12 @@
+from dataclasses import dataclass
+
 from python_sample.domain.direction import Direction
 
-
+@dataclass
 class Coordinate:
 
     x: int
     y: int
-
-    def __init__(self, x: int, y: int):
-        self.x = x
-        self.y = y
-
-    def __repr__(self):
-        return f"Coordinate(x={self.x}, y={self.y})"
-
-    def __eq__(self, other):
-        if isinstance(other, Coordinate):
-            return self.x == other.x and self.y == other.y
-        return False
 
     def next(self, direction: Direction):
         if direction == Direction.NORTH:
