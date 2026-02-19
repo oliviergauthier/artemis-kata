@@ -5,19 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a85f74ca-1d21-4ca8-9e2d-307c5459c42c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/artemis.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/artemis.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/domain/test_coordinate.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/domain/test_coordinate.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/domain/test_direction.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/domain/test_direction.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/domain/test_moon.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/domain/test_moon.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/domain/test_rover.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/domain/test_rover.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_app_input_parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_app_input_parser.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_app_input_reader.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_app_input_reader.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_app_output_formatter.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_app_output_formatter.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -138,7 +126,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1771534012376</updated>
-      <workItem from="1771534013425" duration="571000" />
+      <workItem from="1771534013425" duration="630000" />
     </task>
     <servers />
   </component>
