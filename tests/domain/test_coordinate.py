@@ -1,6 +1,6 @@
 
-from python_sample.domain.coordinate import Coordinate
-from python_sample.domain.direction import Direction
+from artemis.domain.coordinate import Coordinate
+from artemis.domain.direction import Direction
 
 
 class TestCoordinateNext:

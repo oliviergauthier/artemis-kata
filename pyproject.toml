@@ -9,13 +9,14 @@ dependencies = [
     "wireup>=2.7.0",
 ]
 
-[project.scripts]
-artemis = "artemis.cli:app"
-
-[project.optional-dependencies]
+[dependency-groups]
 dev = [
+    "ty>=0.0.17",
     "pytest>=8.0.0",
 ]
+
+[project.scripts]
+artemis = "artemis.cli:app"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -27,7 +28,4 @@ python_functions = ["test_*"]
 requires = ["uv_build>=0.10.3,<0.11.0"]
 build-backend = "uv_build"
 
-[dependency-groups]
-dev = [
-    "ty>=0.0.17",
-]
+

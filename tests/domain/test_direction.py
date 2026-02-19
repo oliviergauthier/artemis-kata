@@ -1,4 +1,4 @@
-from python_sample.domain.direction import Direction
+from artemis.domain.direction import Direction
 
 
 class TestDirectionNextClockwise:

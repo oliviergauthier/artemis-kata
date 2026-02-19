@@ -12,12 +12,19 @@ and follows clean architecture principles with a clear domain model.
 
 ```bash
 # Install dependencies using uv
-uv sync
+uv sync --all-extras
 ```
 
 ## Usage
 
 ```bash
 # Run the application using uv
-uv run artemis
+uv run artemis ./src/input.txt 
+```
+
+## Tests
+
+```bash
+# Run unit tests using uv
+uv run pytest
 ```

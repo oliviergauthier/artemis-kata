@@ -20,26 +20,23 @@ dependencies = [
     { name = "wireup" },
 ]
 
-[package.optional-dependencies]
-dev = [
-    { name = "pytest" },
-]
-
 [package.dev-dependencies]
 dev = [
+    { name = "pytest" },
     { name = "ty" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "typer", specifier = ">=0.24.0" },
     { name = "wireup", specifier = ">=2.7.0" },
 ]
-provides-extras = ["dev"]
 
 [package.metadata.requires-dev]
-dev = [{ name = "ty", specifier = ">=0.0.17" }]
+dev = [
+    { name = "pytest", specifier = ">=8.0.0" },
+    { name = "ty", specifier = ">=0.0.17" },
+]
 
 [[package]]
 name = "click"

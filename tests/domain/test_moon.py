@@ -1,5 +1,5 @@
-from python_sample.domain.moon import Moon
-from python_sample.domain.coordinate import Coordinate
+from artemis.domain.moon import Moon
+from artemis.domain.coordinate import Coordinate
 
 
 class TestMoonContains:

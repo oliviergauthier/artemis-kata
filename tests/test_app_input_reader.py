@@ -1,12 +1,12 @@
 import pytest
 from pathlib import Path
-from python_sample.app_input_reader import AppInputReader
-from python_sample.app_input_parser import AppInputParser
-from python_sample.domain.moon import Moon
-from python_sample.domain.rover import Rover
-from python_sample.domain.coordinate import Coordinate
-from python_sample.domain.direction import Direction
-from python_sample.domain.command import Command
+from artemis.app_input_reader import AppInputReader
+from artemis.app_input_parser import AppInputParser
+from artemis.domain.moon import Moon
+from artemis.domain.rover import Rover
+from artemis.domain.coordinate import Coordinate
+from artemis.domain.direction import Direction
+from artemis.domain.command import Command
 
 
 class TestAppInputReaderContextManager:

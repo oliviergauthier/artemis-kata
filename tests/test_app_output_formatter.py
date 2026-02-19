@@ -1,9 +1,9 @@
 import pytest
-from python_sample.app_output_formatter import AppOutputFormatter
-from python_sample.domain.rover import Rover
-from python_sample.domain.coordinate import Coordinate
-from python_sample.domain.direction import Direction
-from python_sample.domain.moon import Moon
+from artemis.app_output_formatter import AppOutputFormatter
+from artemis.domain.rover import Rover
+from artemis.domain.coordinate import Coordinate
+from artemis.domain.direction import Direction
+from artemis.domain.moon import Moon
 
 
 class TestFormat:
