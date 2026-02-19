@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-python-sample = "python_sample.app:app"
+python-sample = "python_sample.cli:app"
 
 [project.optional-dependencies]
 dev = [
