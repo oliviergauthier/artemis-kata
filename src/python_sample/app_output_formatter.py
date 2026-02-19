@@ -4,7 +4,7 @@ from python_sample.domain.rover import Rover
 
 class AppOutputFormatter:
     def format(self, rover: Rover) -> str:
-        return f"{rover.coordinate.x}, {rover.coordinate.y})  {self._format_direction(rover.direction)}"
+        return f"{rover.coordinate.x} {rover.coordinate.y} {self._format_direction(rover.direction)}"
 
     def _format_direction(self, direction: Direction) -> str:
         if direction == Direction.NORTH:

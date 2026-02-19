@@ -16,7 +16,7 @@ class Rover:
         self.moon = moon
 
     def execute(self, command : Command):
-        if command == Command.MOVE:
+        if command == Command.FORWARD:
             next_coordinate = self.coordinate.next(self.direction)
             if self.moon.contains(next_coordinate):
                 self.coordinate = next_coordinate

@@ -2,7 +2,7 @@ from enum import Enum
 
 
 class Command(Enum):
-    MOVE = "M"
+    FORWARD = "F"
     TURN_LEFT = "L"
     TURN_RIGHT = "R"
 
