@@ -1,3 +1,4 @@
+import logging
 from pathlib import Path
 
 import typer
@@ -10,6 +11,11 @@ app = typer.Typer()
 
 @app.command()
 def run(filename: Path = typer.Argument(..., help="The file to read from")):
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+    )
+
     parser = AppInputParser()
     formatter = AppOutputFormatter()
 
