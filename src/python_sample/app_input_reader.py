@@ -30,6 +30,8 @@ class AppInputReader:
         return self._current_line and self._current_line != ""
 
     def read_line(self) -> str:
+        if self._current_line is None:
+            raise ValueError("File not opened")
         previous_line = self._current_line
         self._current_line = self._file.readline()
         return previous_line
