@@ -24,6 +24,6 @@ class AppInputParser:
         direction = Direction(parts[2])
         return Rover(Coordinates(x, y), direction, moon)
 
-    def pars_commands(self, line: str) -> list[Command]:
+    def parse_commands(self, line: str) -> list[Command]:
         print(f"Parsing commands: {line}")
         return [Command(c) for c in line.strip()]

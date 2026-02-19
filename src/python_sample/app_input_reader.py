@@ -27,7 +27,7 @@ class AppInputReader:
         self._file.close()
 
     def has_next(self):
-        return self._current_line and self._current_line is not ""
+        return self._current_line and self._current_line != ""
 
     def read_line(self) -> str:
         previous_line = self._current_line
@@ -41,4 +41,4 @@ class AppInputReader:
         return self._parser.parse_rover(self.read_line(), moon)
 
     def read_commands(self) -> list[Command]:
-        return self._parser.pars_commands(self.read_line())
+        return self._parser.parse_commands(self.read_line())

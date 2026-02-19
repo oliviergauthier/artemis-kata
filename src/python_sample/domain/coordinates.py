@@ -2,6 +2,10 @@ from python_sample.domain.direction import Direction
 
 
 class Coordinates:
+
+    x: int
+    y: int
+
     def __init__(self, x: int, y: int):
         self.x = x
         self.y = y
