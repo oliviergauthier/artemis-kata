@@ -2,10 +2,10 @@ import logging
 from pathlib import Path
 
 import typer
+import wireup
 
+import python_sample
 from python_sample.app import App
-from python_sample.app_input_parser import AppInputParser
-from python_sample.app_output_formatter import AppOutputFormatter
 
 app = typer.Typer()
 
@@ -16,7 +16,10 @@ def run(filename: Path = typer.Argument(..., help="The file to read from")):
         format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
     )
 
-    application = App(AppInputParser(), AppOutputFormatter())
+    container = wireup.create_sync_container(
+        injectables=[python_sample]
+    )
+    application = container.get(App)
     result = application.run(filename)
     print(result)
 

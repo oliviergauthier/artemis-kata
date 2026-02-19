@@ -1,6 +1,8 @@
 import logging
 import re
 
+from wireup import injectable
+
 from python_sample.domain.command import Command
 from python_sample.domain.coordinate import Coordinate
 from python_sample.domain.direction import Direction
@@ -9,6 +11,7 @@ from python_sample.domain.rover import Rover
 
 logger = logging.getLogger(__name__)
 
+@injectable
 class AppInputParser:
 
     def parse_moon(self, line: str) -> Moon:
