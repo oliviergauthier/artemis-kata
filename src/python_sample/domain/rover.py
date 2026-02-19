@@ -6,23 +6,23 @@ from python_sample.domain.moon import Moon
 
 class Rover:
 
-    _coordinate: Coordinates
-    _direction: Direction
-    _moon: Moon
+    coordinate: Coordinates
+    direction: Direction
+    moon: Moon
 
     def __init__(self, coordinate: Coordinates, direction: Direction, moon: Moon):
-        self._coordinate = coordinate
-        self._direction = direction
-        self._moon = moon
+        self.coordinate = coordinate
+        self.direction = direction
+        self.moon = moon
 
-    def handle(self, command : Command):
+    def execute(self, command : Command):
         if command == Command.MOVE:
-            next_coordinate = self._coordinate.next(self._direction)
-            if self._moon.contains(next_coordinate):
-                self._coordinate = next_coordinate
+            next_coordinate = self.coordinate.next(self.direction)
+            if self.moon.contains(next_coordinate):
+                self.coordinate = next_coordinate
         elif command == Command.TURN_LEFT:
-            self._direction = self._direction.prev_clockwise()
+            self.direction = self.direction.prev_clockwise()
         elif command == Command.TURN_RIGHT:
-            self._direction = self._direction.next_clockwise()
+            self.direction = self.direction.next_clockwise()
         else:
             raise ValueError(f"Invalid command: {command}")

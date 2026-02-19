@@ -7,10 +7,12 @@ authors = [
     { name = "Olivier Gauthier", email = "ogauthier@betomorrow.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "typer>=0.24.0",
+]
 
 [project.scripts]
-python-sample = "python_sample:main"
+python-sample = "python_sample.app:app"
 
 [project.optional-dependencies]
 dev = [
