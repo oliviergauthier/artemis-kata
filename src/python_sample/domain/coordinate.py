@@ -11,7 +11,7 @@ class Coordinate:
         self.y = y
 
     def __repr__(self):
-        return f"Coordinates(x={self.x}, y={self.y})"
+        return f"Coordinate(x={self.x}, y={self.y})"
 
     def __eq__(self, other):
         if isinstance(other, Coordinate):
